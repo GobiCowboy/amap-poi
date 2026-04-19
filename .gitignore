@@ -1,0 +1,24 @@
+# 虚拟环境
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# macOS
+.DS_Store
+
+# API Key 等敏感配置
+*.key
+.env
+.env.local
+
+# 测试/临时输出
+*.json
+!requirements.txt
+
+# IDE
+.vscode/
+.idea/
